@@ -1,5 +1,9 @@
 <!-- Non-breaking space in anchor tags required by Safari, when link comes from another page. -->
 
+Link to the [INGA project website](http://www.ibr.cs.tu-bs.de/projects/inga/).
+
+Below you find the content of the contiki-os repository.
+
 Welcome to the Contiki wiki! The main sections are available from the table below, or from the sidebar at right, which appears on each page. So explore, you won't get lost. :-)
 
 <table
