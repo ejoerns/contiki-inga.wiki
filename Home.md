@@ -7,5 +7,5 @@ Note: This is the wiki for the INGA sensor platform. For general information abo
 * [[FAT file system]]
 * [[Node Configuration]]
 * [[Project Setup]]
-* [[Comipilation Settings]]
+* [[Compilation Settings]]
 

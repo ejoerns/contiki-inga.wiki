@@ -9,7 +9,7 @@ These are
 - TX power
 - channel
 
-== Settings app ==
+## Settings app
 
 For changing configuration, the INGA platform provides an APP[wiki:app]
 called `settings_set`.
@@ -23,7 +23,7 @@ the corresponding makefile argument:
 
 > Note: It is advised to clean the project and rebuild after changing configuration parameter.
 
-=== Setting Node ID ===
+### Setting Node ID
 
 Compile with NODE_ID=<id>
 

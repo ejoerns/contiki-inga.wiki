@@ -2,7 +2,7 @@
 
     make TARGET=inga savetarget
 
-== Makefile ==
+## Makefile
 
     CONTIKI_PROJECT = myproject
     
@@ -27,7 +27,7 @@ Tell compiler to use project conf.h
     -DPROJECT_CONF_H=project-conf.h
 
 
-=== Using apps ===
+### Using apps
 In your projects Makefile type
 
     APPS = app-name1 app-name2

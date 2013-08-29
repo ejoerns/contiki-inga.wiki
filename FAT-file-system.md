@@ -14,7 +14,7 @@ The microSD card needs to be powered off to be able to read accelerometer measur
 The basic file manipulation interface is provided by the standard contriki cfs-interface and are prefixed with cfs_.
 FAT implementation specific functions are prefixed cfs_fat_.
 
-== Compile FLAGS ==
+## Compile FLAGS
 
 To enable FAT you must specify
 
@@ -23,7 +23,7 @@ To enable FAT you must specify
 
 in your projects makefile
 
-== Mount / Unmount file system ==
+## Mount / Unmount file system
 
 To be able to access a file system either on microSD card or internal flash the device first needs to be found
 and mounted correctly.
@@ -51,7 +51,7 @@ and mounted correctly.
     cfs_fat_umount_device();
 
 
-== Write to file ==
+## Write to file
 
     int fd;
   
@@ -64,7 +64,7 @@ and mounted correctly.
   
     cfs_close(fd);
 
-== Read from file ==
+## Read from file
 
     int fd, n;
   
@@ -77,11 +77,11 @@ and mounted correctly.
   
     cfs_close(fd);
 
-== Get file information ==
+## Get file information
 
-=== Size ===
+### Size
 
-=== Creation date/time ===
+### Creation date/time
 
-=== Modification date/time ===
+### Modification date/time
 

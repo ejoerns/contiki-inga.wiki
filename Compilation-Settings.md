@@ -6,28 +6,28 @@ as a project-conf file with
     -DPROJECT_CONF_H=filename.h
 
 
-=== Enable Debugging output ===
+### Enable Debugging output
 
     -DDEBUG=1
 
 
-=== Disable boot screen ===
+### Disable boot screen
 
     -DANNOUNCE_BOOT=0
 
 
-=== Webserver ===
+### Webserver
 
     -DAVR_WEBSERVER
 
 
 
-== Makefile settings ==
+## Makefile settings
 
-=== Rime ===
+### Rime
 Default
 
-=== IPv6 ===
+### IPv6
 Enables IPv6
 
     UIP_CONF_IPV6=1
@@ -37,31 +37,31 @@ or
     -DWITH_UIP6=1
 
 
-=== DTN ===
+### DTN
 
     WITH_DTN=1
 
 
-=== RPL ===
+### RPL
 Enables routing protocol
 
     WITH_RPL=1
 
 
-=== Slip ===
+### Slip
 Enables Slip
 
     WITH_SLIP=1
 
 
-=== Profiling ===
+### Profiling
 Enables profiling
 
     ENABLE_PROFILING=1
 
 
 
-=== File System ===
+### File System
 Use either Coffee or FAT file system
 
     CFS=coffee/fat
