@@ -6,7 +6,7 @@ To access the microSD card there is both an SD card interface and a FAT32 librar
 The driver does not support VFAT thus file names are allowed only in 8.3 format.
 Accessing subdirectories is supported, creation of subdirectories currently not.
 
-Note: In INGA version 1.4 it is *not* possible to access both the accelerometer and the SD card interface simultaneously.
+> Note: In INGA version 1.4 it is *not* possible to access both the accelerometer and the SD card interface simultaneously.
 The microSD card needs to be powered off to be able to read accelerometer measurements.
 
 The basic file manipulation interface is provided by the standard contriki cfs-interface and are prefixed with cfs_.
