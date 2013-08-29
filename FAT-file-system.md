@@ -1,5 +1,3 @@
-= microSD and FAT Support =
-
 contiki-inga comes along with a microSD card reader and an onboard flash module.
 Both can be used to log sensor data, share configuration data or install encryption keys.
 
@@ -18,7 +16,6 @@ FAT implementation specific functions are prefixed cfs_fat_.
 
 To enable FAT you must specify
 
-    #!Makefile
     CFS=fate
 
 in your projects makefile
