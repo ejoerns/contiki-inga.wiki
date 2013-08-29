@@ -6,8 +6,10 @@ For general information about INGA visit the [project website](http://www.ibr.cs
 
 For general information about Contiki OS see the official [Contiki wiki](https://github.com/contiki-os/contiki/wiki).
 
+* [[Sensors]]
 * [[FAT file system]]
 * [[Node Configuration]]
 * [[Project Setup]]
 * [[Compilation Settings]]
+* [[Webserver]]
 
