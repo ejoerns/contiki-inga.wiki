@@ -1,5 +1,3 @@
-= Node Configuration =
-
 INGA allows the user to configure some parameters stored in EEPROM.
 
 These are
