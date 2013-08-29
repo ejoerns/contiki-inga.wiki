@@ -16,7 +16,7 @@ FAT implementation specific functions are prefixed cfs_fat_.
 
 To enable FAT you must specify
 
-    CFS=fate
+    CFS=fat
 
 in your projects makefile
 
