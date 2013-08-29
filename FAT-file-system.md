@@ -70,7 +70,10 @@ and mounted correctly.
       return -1;
     }
   
-    n = cfs_read(fd, buffer, buffer_size);
+    do {
+      n = cfs_read(fd, buffer, buffer_size);
+      // use data in buffer...
+    } while (n == buffer_size);
   
     cfs_close(fd);
 
