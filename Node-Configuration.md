@@ -38,15 +38,17 @@ You can use the code to programm multiple motes with different parameters.
 
 ### Available settings
 
-* `NODE_ID=<id>` sets the motes PAN address
+With number of bits in brackets:
 
-* `PAN_ID=<id>` sets the motes PAN id
+* `NODE_ID=<id(16)>` sets the motes PAN address
 
-* `RADIO_CHANNEL=<channel>` sets the motes radio channel
+* `PAN_ID=<id(16)>` sets the motes PAN id
 
-* `RADIO_TX_POWER=<power>` sets the motes radio transmission power
+* `RADIO_CHANNEL=<channel(8)>` sets the motes radio channel
 
-* `EUI64=<xx:xx:xx:xx:xx:xx:xx:xx>` sets the motes EUI64 address,  Example: `EUI64=01:23:45:67:89:AB:cd:EF`
+* `RADIO_TX_POWER=<power(8)>` sets the motes radio transmission power
+
+* `EUI64=<xx:xx:xx:xx:xx:xx:xx:xx(64)>` sets the motes EUI64 address,  Example: `EUI64=01:23:45:67:89:AB:cd:EF`
 
 
 ### Deactivate Settings app
