@@ -11,6 +11,8 @@ These are
 
 As only running code can modify the settings you need to upload a program containing the required setting routines. The INGA Settings App reduces the effort to a few modifications.
 
+## Add and modify settings
+
 ### Enable Settings app
 
 For changing configuration, the INGA platform provides the APP `settings_set`.
@@ -44,7 +46,7 @@ You can use the code to programm multiple motes with different parameters.
 
 * `RADIO_TX_POWER=<power>` sets the motes radio transmission power
 
-* `EUI64=<EUI64>` sets the motes EUI64 address,  Example: `EUI64=0x0123456789ABCDEF`
+* `EUI64=<xx:xx:xx:xx:xx:xx:xx:xx>` sets the motes EUI64 address,  Example: `EUI64=01:23:45:67:89:AB:cd:EF`
 
 
 ### Deactivate Settings app
@@ -54,4 +56,15 @@ To avoid writing the settings to the same mote at every restart you should clean
 Then your're done!
 
 
+## Delete settings
 
+Activate the settings_delete app by adding this line to your projects Makefile:
+
+    APPS += settings_delete
+
+By compiling your project with `SETTINGS_DELETE=1` you can wipe all previously used settings to get a virgin EEPROM config section.
+
+    make TARGET=inga SETTINGS_DELETE=1 inga_demo.upload
+> Note: It is advised to clean the project and rebuild after changing configuration parameter.
+
+> Note: To not wipe data each time you restart the program remove the settings_delete APP from your Makefile and reprogram your mote.
