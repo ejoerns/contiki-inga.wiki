@@ -55,41 +55,41 @@ Create and Add a CGI script:
 
 1. create generator function:
 
-    static unsigned short
-      generate_any_content(void *arg)
-      {
-        // do nice stuff here...
-        return httpd_snprintf("custom text");
-      }
+        static unsigned short
+        generate_any_content(void *arg)
+        {
+          // do nice stuff here...
+          return httpd_snprintf("custom text");
+        }
 
 2. create socket handler
 
-    static
-      PT_THREAD(any_content(struct httpd_state *s, char *ptr))
-      {
+        static
+        PT_THREAD(any_content(struct httpd_state *s, char *ptr))
+        {
   
-        PSOCK_BEGIN(&s->sout);
+          PSOCK_BEGIN(&s->sout);
   
-        PSOCK_GENERATOR_SEND(&s->sout, generate_any_content, (void *) ptr);
+          PSOCK_GENERATOR_SEND(&s->sout, generate_any_content, (void *) ptr);
   
-        PSOCK_END(&s->sout);
-      }
+          PSOCK_END(&s->sout);
+        }
 
 3. creat cgi call
 
 
-    HTTPD_CGI_CALL(my_content, "my_content_name", any_content);
+        HTTPD_CGI_CALL(my_content, "my_content_name", any_content);
 
 
 4. Add cgi call
 
 
-    httpd_cgi_add(&my_content)
+        httpd_cgi_add(&my_content)
 
 
 To include the script in an html page, you need to add such a a line to your .shtml file.
 
-    !% my_content_name
+        !% my_content_name
 
 
 > Note: The webserver scans for script includes only in files ending with `.shtml` .
