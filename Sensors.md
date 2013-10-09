@@ -1,9 +1,9 @@
 The INGA platform contains multiple sensors:
 
 - [[Accelerometer]]
-- [[Gyroscope]
-- [[Pressure/Temperature sensor]
-- [[Battery sensor]
+- [[Gyroscope]]
+- [[Pressure/Temperature sensor]]
+- [[Battery sensor]]
 
 Can be controlled with the standard contiki sensor interace
 
