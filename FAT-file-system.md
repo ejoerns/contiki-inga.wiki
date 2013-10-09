@@ -1,4 +1,4 @@
-contiki-inga comes along with a microSD card reader and an onboard flash module.
+INGA is equipped both with a microSD card reader and an onboard flash module.
 Both can be used to log sensor data, share configuration data or install encryption keys.
 
 To access the microSD card there is both an SD card interface and a FAT32 library available in contiki-inga.
@@ -9,8 +9,8 @@ Accessing subdirectories is supported, creation of subdirectories currently not.
 > Note: In INGA version 1.4 it is *not* possible to access both the accelerometer and the SD card interface simultaneously.
 The microSD card needs to be powered off to be able to read accelerometer measurements.
 
-The basic file manipulation interface is provided by the standard contriki cfs-interface and are prefixed with cfs_.
-FAT implementation specific functions are prefixed cfs_fat_.
+The basic file manipulation interface is provided by the standard contiki cfs-interface and are prefixed with `cfs_`.
+FAT implementation specific functions are prefixed `cfs_fat_`.
 
 ## Compile FLAGS
 
@@ -18,7 +18,7 @@ To enable FAT you must specify
 
     CFS=fat
 
-in your projects makefile
+in your projects Makefile
 
 ## Mount / Unmount file system
 
