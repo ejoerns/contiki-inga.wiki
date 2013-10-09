@@ -1,7 +1,3 @@
-= Webserver =
-
-## webserver
-
 ## webserver-nano
 
 > Note: UIP_CONF_BUFFER_SIZE Must be set to max size of CGI generated header + TCP/IP-header (60 Bytes)
