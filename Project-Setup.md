@@ -1,32 +1,44 @@
+This tutorial describes how to create a new project using contiki(-inga).
 
-    make TARGET=inga savetarget
+_Prerequisites_: Directory with a clone of Contiki
 
-## Makefile
+## Basic Setup
 
-    CONTIKI_PROJECT = myproject
+1. Create a directory for your project somewhere.
+
+        mkdir myproject
+
+2. Create a `Makefile` with the following structure:
+
+        CONTIKI_PROJECT = myproject
     
-    all: $(CONTIKI_PROJECT)
+        all: $(CONTIKI_PROJECT)
     
-    PROJECT_SOURCEFILES=main.c foo.c bar.c
+        PROJECT_SOURCEFILES = file1.c file2.c
     
-    CONTIKI = /path/to/contiki
+        CONTIKI = /path/to/contiki
 
+    1. Replace `myproject` with the main file of your project
+    2. Add other sourcefiles to `PROJECT_SOURCEFILES`
+    3. Set `CONTIKI` to the path where your Contiki is located
 
+3. Create a project configuration file
 
-Create dir myproject
+        touch project-conf.h
 
-    mkdir myproject
+4. Save your target platform
 
-Create file project-conf.h
+        make TARGET=inga savetarget
 
-    touch project-conf.h
+## Fubar
 
 Tell compiler to use project conf.h
 
     -DPROJECT_CONF_H=project-conf.h
 
 
-### Using apps
+## Using Apps
+
 In your projects Makefile type
 
     APPS = app-name1 app-name2
