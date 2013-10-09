@@ -9,6 +9,14 @@ Can be controlled with the standard contiki sensor interace
 
 ## General Usage
 
+### Sensor lookup
+
+Sensor is identified by a char name.
+
+    sensors_find("Name");
+
+### Sensor usage
+
 Activate sensor
 
     SENSORS_ACTIVATE(sensor_name);
