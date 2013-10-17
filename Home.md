@@ -6,6 +6,38 @@ For general information about INGA visit the [project website](http://www.ibr.cs
 
 For general information about Contiki OS see the official [Contiki wiki](https://github.com/contiki-os/contiki/wiki).
 
+## Communication
+
+INGA is equipped with an 802.15.4 radio transceiver and a serial link.
+Supportd network stacks are 
+- **TCP/IPv6**
+- **UDP/IPv6**
+- **RIME**
+- µDTN (available [here](http://git.ibr.cs.tu-bs.de/?p=project-cm-2011-udtn.git)).
+
+## Sensors
+
+INGA is equpped with these physical sensors:
+
+- 3 axis accelerometer
+- 3 axis gyroscope
+- pressure/temperature sensor
+
+Additionally an ADC and an ADC-based battery sensor are implemented.
+
+## File Systems
+
+The Contiki INGA port currently provides support for two file systems:
+The Contiki _COFFEE_ file system and the common [[FAT32|FAT file system]] file system.
+
+Supported Storage devices:
+- **EEPROM** (COFFEE)
+- **internal Flash** (COFFEE)
+- **onboard Flash module** (FAT/COFFEE)
+- **SD Card** (FAT/COFFEE)
+
+fubar
+
 * [[Sensors]]
 * [[FAT file system]]
 * [[Node Configuration]]
