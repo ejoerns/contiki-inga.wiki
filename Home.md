@@ -25,6 +25,8 @@ INGA is equpped with these physical sensors:
 
 Additionally an ADC and an ADC-based battery sensor are implemented.
 
+For using the sensor interface read [[here...|Sensors]]
+
 ## File Systems
 
 The Contiki INGA port currently provides support for two file systems:
@@ -36,12 +38,13 @@ Supported Storage devices:
 - **onboard Flash module** (FAT/COFFEE)
 - **SD Card** (FAT/COFFEE)
 
-fubar
+## Getting Started 
 
-* [[Sensors]]
-* [[FAT file system]]
-* [[Node Configuration]]
 * [[Project Setup]]
+* [[Node Configuration]]
 * [[Compilation Settings]]
+
+## Advanced Topics
+
 * [[Webserver]]
 
