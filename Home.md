@@ -30,7 +30,7 @@ For using the sensor interface read [[here...|Sensors]]
 ## File Systems
 
 The Contiki INGA port currently provides support for two file systems:
-The Contiki _COFFEE_ file system and the common [[FAT32|FAT file system]] file system.
+The Contiki [[Coffee|Coffee file system]] file system and the common [[FAT32|FAT file system]] file system.
 
 Supported Storage devices:
 - **EEPROM** (COFFEE)
