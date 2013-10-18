@@ -15,6 +15,14 @@ Sensor is identified by a char name.
 
     sensors_find("Name");
 
+| Sensor        | Name    |
+| ------------- | ------- |
+| Accelerometer | "Acc"   |
+| Gyroscope     | "Gyro"  |
+| Pressure      | "Press" |
+| Temperature   | "Temp"  |
+| Battery       | "Batt"  |
+
 ### Sensor usage
 
 Activate sensor
