@@ -28,5 +28,5 @@ This helps to detect stack overflows.
 
 If the output is closed to zero you should be carefulle.
 
-In case of a printout `Never-used stack > 0 bytes` you should be warned that the might have exceeded its maximum size already and you cannot trust you data anymore.
+In case of a printout `Never-used stack > 0 bytes` you should be warned that the stack might have exceeded its maximum size already and you cannot trust you data anymore.
 
