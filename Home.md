@@ -34,7 +34,7 @@ The Contiki [[Coffee|Coffee file system]] file system and the common [[FAT32|FAT
 
 Supported Storage devices:
 - **EEPROM** (COFFEE)
-- **internal Flash** (COFFEE)
+- **internal Flash** (COFFEE, requires bootloader support!)
 - **onboard Flash module** (FAT/COFFEE)
 - **SD Card** (FAT/COFFEE)
 
