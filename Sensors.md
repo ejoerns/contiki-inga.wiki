@@ -1,11 +1,11 @@
-The INGA platform contains multiple sensors:
+The INGA platform contains multiple sensors that
+can be controlled with the standard Contiki sensor interface:
 
 - [[Accelerometer]]
 - [[Gyroscope]]
 - [[Pressure/Temperature sensor]]
 - [[Battery sensor]]
 
-Can be controlled with the standard contiki sensor interace
 
 ## General Usage
 
