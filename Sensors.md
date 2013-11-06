@@ -9,11 +9,14 @@ Can be controlled with the standard contiki sensor interace
 
 ## General Usage
 
+    #include "sensors.h"
+
 ### Sensor lookup
 
 Sensor is identified by a char name.
 
-    sensors_find("Name");
+    struct sensors_sensor *mysensor;
+    mysensor = sensors_find("Name");
 
 | Sensor        | Name    |
 | ------------- | ------- |
