@@ -4,8 +4,7 @@ Activate COFFEE in your projects Makefile by setting
 
 You can choose only a single device that uses Coffe.
 
-Choose device by setting variable `COFFEE_DEVICE=<ID>` in your projects Makefile.
-Take valid values for ID from the following table:
+Choose device by defining `COFFEE_DEVICE` with one of the device numbers noted in the table below, e.g. with `CFLAGS+=-DCOFFEE_DEVICE=5`.
 
 | Device           | ID |
 | ---------------- |:--:|
