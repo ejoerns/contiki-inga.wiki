@@ -1,4 +1,10 @@
-Accelerometer example:
+### Configurations
+
+* `ACC_CONF_SENSITIVITY`
+* `ACC_CONF_DATA_RATE`
+
+
+### Accelerometer example:
 
     #include "sensors.h"
     #include "dev/acc-sensor.h"
