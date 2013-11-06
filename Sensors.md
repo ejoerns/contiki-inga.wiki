@@ -13,8 +13,8 @@ Can be controlled with the standard contiki sensor interace
 
 ### Sensor lookup
 
-The `sensors_find()` method can be used to get a pointer to s specific sensor
-that can be identified by a string name.
+The `sensors_find()` method can be used to get a pointer to a specific sensor.
+For that, each sensor can be identified by a string name.
 
     struct sensors_sensor *mysensor;
     mysensor = sensors_find("Name");
@@ -28,6 +28,9 @@ that can be identified by a string name.
 | Battery       | "Batt"  |
 
 ### Sensor usage
+
+All sensors share a common interface, that allows to activate/deactivate the sensor,
+configure it and read its data.
 
 Activate sensor
 
