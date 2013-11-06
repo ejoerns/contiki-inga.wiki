@@ -25,7 +25,7 @@ INGA is equpped with these physical sensors:
 
 Additionally an ADC and an ADC-based battery sensor are implemented.
 
-For using the sensor interface read [[here...|Sensors]]
+For using the Contiki sensor interface with these sensors read [[here...|Sensors]]
 
 ## File Systems
 
