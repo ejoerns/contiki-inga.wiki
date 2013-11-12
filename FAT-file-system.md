@@ -81,7 +81,7 @@ and mounted correctly.
 
 ### Size
 
-You can use cfs_seek to get the file size with only using the Contiki interface
+You can use `cfs_seek()` to get the file size with only using the Contiki interface
 
     int fd = cfs_open(name, CFS_READ);
     uint32_t file_size = cfs_seek(fd, 0, CFS_SEEK_END) + 1;
