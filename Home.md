@@ -9,7 +9,7 @@ For general information about Contiki OS see the official [Contiki wiki](https:/
 ## Communication
 
 INGA is equipped with an 802.15.4 radio transceiver and a serial link.
-Supportd network stacks are 
+Supported network stacks are 
 - **TCP/IPv6**
 - **UDP/IPv6**
 - **RIME**
@@ -17,7 +17,7 @@ Supportd network stacks are
 
 ## Sensors
 
-INGA is equpped with these physical sensors:
+INGA is equipped with these physical sensors:
 
 - 3 axis accelerometer
 - 3 axis gyroscope
