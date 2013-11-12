@@ -81,7 +81,26 @@ and mounted correctly.
 
 ### Size
 
-### Creation date/time
+You can use cfs_seek to get the file size with only using the Contiki interface
 
-### Modification date/time
+    int fd = cfs_open(name, CFS_READ);
+    uint32_t file_size = cfs_seek(fd, 0, CFS_SEEK_END) + 1;
 
+Or you use the `cfs_fat` specific function `cfs_fat_file_size()`
+
+    #include "cfs-fat.h"
+    uint32_t file_size = cfs_fat_file_size(int fd)
+
+### Modification and creation date/time
+
+To get the date/time of creation use
+
+    uint16_t cfs_fat_get_create_date(int fd);
+
+    uint16_t cfs_fat_get_create_time(int fd);
+
+To get the date/time of last modification use
+
+    uint16_t cfs_fat_get_last_date(int fd);
+
+    uint16_t cfs_fat_get_last_time(int fd);
