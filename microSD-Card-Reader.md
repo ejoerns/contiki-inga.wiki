@@ -10,7 +10,7 @@ Based on this, support for the common `FAT16/32` file system and the Contiki fil
 
     
 
-## Mounting a microSD Card
+### Enabling the microSD Card
 
 To use the sd card you have to power it on first of all.
 
