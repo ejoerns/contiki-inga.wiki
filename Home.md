@@ -17,11 +17,13 @@ Supported network stacks are
 
 ## Sensors
 
-INGA is equipped with these physical sensors:
+INGA is provides these sensors:
 
-- 3 axis accelerometer
-- 3 axis gyroscope
-- pressure/temperature sensor
+- 3 axis accelerometer (ADXL345)
+- 3 axis gyroscope (L3G4200D)
+- pressure/temperature sensor (BMP085)
+- a/d converter (AVR)
+- button
 
 Additionally an ADC and an ADC-based battery sensor are implemented.
 
