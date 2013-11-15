@@ -1,0 +1,418 @@
+
+== Status of Contiki for INGA ==
+[http://www.contiki-os.org/ Contiki OS] is currently being ported to the INGA platform. While we have many things running already, some things are still Work in Progress. Please have a look at the following table to see which features are implemented and tested.
+
+{| border=1 class="simple"
+! '''Category'''	
+! '''Feature'''			
+! '''Implementation'''			
+! '''Status'''	
+! '''Tested'''	
+! '''Test?'''			
+! '''Remarks''' 						
+|- 
+| 			
+| 					
+| 					
+| 		
+| 		
+| 				
+| 							
+|- 
+|  '''Basic'''		
+|  Printf, serial, etc. support		
+|  "master"				
+|  Yes		
+|  Yes		
+|  ???				
+| 							
+|- 
+| 			
+| 					
+| 					
+| 		
+| 		
+| 				
+| 							
+|- 
+|  '''Timers'''		
+| 					
+| 					
+| 		
+| 		
+| 				
+| 							
+|- 
+| 			
+|  rtimer				
+|  "master"				
+|  Yes		
+| 		
+| 				
+| 							
+|- 
+| 			
+|  etimers				
+|  "master"				
+|  Yes		
+|  Yes		
+|  ???				
+| 							
+|- 
+| 			
+|  ctimers				
+|  "master"				
+|  Yes		
+|  Yes		
+|  ???				
+| 							
+|- 
+| 			
+| 					
+| 					
+| 		
+| 		
+| 				
+| 							
+|- 
+|  '''Networking'''	
+| 					
+| 					
+| 		
+| 		
+| 				
+| 							
+|- 
+| 			
+|  uIPv6				
+|  "master"				
+|  Yes		
+|  Yes		
+|  [[Image(http://jenkins.ibr.cs.tu-bs.de/jenkins/buildStatus/icon?job=inga--develop--run/label=inga-sd%2Ctest=net-udp)]]				
+| 							
+|- 
+| 			
+|  uIPv6 Routing			
+| 					
+| 		
+| 		
+| 				
+| 							
+|- 
+| 			
+|  Rime					
+|  "master"				
+|  Yes		
+|  Yes		
+|  [[Image(http://jenkins.ibr.cs.tu-bs.de/jenkins/buildStatus/icon?job=inga--develop--run/label=inga-sd%2Ctest=net-rime-unicast)]] 
+| 							
+|- 
+| 			
+|  Radio Auto Ack and Retransmit	
+|  					
+|  WiP		
+| 		
+|  				
+| 							
+|- 
+| 			
+|  Contiki MAC Support			
+| 					
+| 		
+| 		
+| 				
+| 							
+|- 
+| 			
+|  muDTN				
+|  special repository georg/inga-port	
+|  WiP		
+|  Yes		
+|  WiP (see [http://134.169.35.236:8080/ Jenkins])	
+| 							
+|- 
+| 			
+| 					
+| 					
+| 		
+| 		
+| 				
+| 							
+|- 
+|  '''Sensors'''	
+| 					
+| 					
+| 		
+| 		
+| 				
+| 							
+|- 
+| 			
+|  Button Sensor			
+|  "master"				
+|  Yes		
+|  Yes		
+|  ???				
+| 							
+|- 
+| 			
+|  Acceleratormeter Sensor		
+|  "master"				
+|  Yes		
+|  Yes		
+|  [[Image(http://jenkins.ibr.cs.tu-bs.de/jenkins/buildStatus/icon?job=inga--develop--run/label=inga-sd%2Ctest=sensor-acc)]]				
+| 							
+|- 
+| 			
+|  Gyroscope Sensor			
+|  "master"				
+|  Yes		
+|  Yes		
+|  [[Image(http://jenkins.ibr.cs.tu-bs.de/jenkins/buildStatus/icon?job=inga--develop--run/label=inga-sd%2Ctest=sensor-gyro)]] 
+| 							
+|- 
+| 			
+|  Air Pressure Sensor			
+|  "master"				
+|  Yes		
+|  Yes		
+|  [[Image(http://jenkins.ibr.cs.tu-bs.de/jenkins/buildStatus/icon?job=inga--develop--run/label=inga-sd%2Ctest=sensor-temppress)]]			
+| 							
+|- 
+| 			
+|  Radio Sensor				
+|  "master"				
+|  Yes		
+|  Yes		
+|  ???		
+| 							
+|- 
+| 			
+|  Power Sensor				
+| 					
+| 		
+| 		
+|  [[Image(http://jenkins.ibr.cs.tu-bs.de/jenkins/buildStatus/icon?job=inga--develop--run/label=inga-sd%2Ctest=sensor-battery)]]				
+| 							
+|- 
+| 			
+| 					
+| 					
+| 		
+| 		
+| 				
+| 							
+|- 
+|  '''Peripherals'''	
+| 					
+| 					
+| 		
+| 		
+| 				
+| 							
+|- 
+| 			
+|  ADC support				
+|  "master"				
+|  Yes		
+| 		
+|  ???				
+| 							
+|- 
+| 			
+|  I2C support				
+|  "master"				
+|  Yes		
+|  Yes		
+|  ???				
+| 							
+|- 
+| 			
+|  SPI support				
+|  "master"				
+|  Yes		
+|  Yes		
+|  ???				
+| 							
+|- 
+| 			
+|  SD support				
+| 					
+| 		
+| 		
+| 				
+| 							
+|- 
+| 			
+| 					
+| 					
+| 		
+| 		
+| 				
+| 							
+|- 
+|  '''Data Storage'''	
+| 					
+| 					
+| 		
+| 		
+| 				
+| 							
+|- 
+| 			
+|  Coffee on AT45DB flash chip		
+|  "master"				
+|  Yes		
+|  Yes		
+|  [[File:http://jenkins.ibr.cs.tu-bs.de/jenkins/buildStatus/icon?job=inga--develop--run/label=inga-sd,test=coffee-extflash|50px|Status Icon]]
+| 							
+|- 
+| 			
+|  Coffee on SD Card			
+|  "master"				
+|  Yes		
+|  Yes		
+|  [[Image(http://jenkins.ibr.cs.tu-bs.de/jenkins/buildStatus/icon?job=inga--develop--run/label=inga-sd%2Ctest=coffee-sdcard)]]				
+| 							
+|- 
+| 			
+|  FAT on AT45DB flash chip		
+|  "master"				
+|  Yes		
+| 		
+| 				
+| 							
+|- 
+| 			
+|  FAT on SD Card			
+|  "master"				
+|  Yes		
+|  		
+|  [[Image(http://jenkins.ibr.cs.tu-bs.de/jenkins/buildStatus/icon?job=inga--develop--run/label=inga-sd%2Ctest=fat-sd)]]				
+| 							
+|- 
+| 			
+| 					
+| 					
+| 		
+| 		
+| 				
+| 							
+|- 
+|  '''Tools'''		
+| 					
+| 					
+| 		
+| 		
+| 				
+| 							
+|- 
+| 			
+|  Node ID				
+|  "georg/addressfilter-byteorder-fix"	
+|  Yes		
+|  Yes		
+|  ???				
+| 							
+|- 
+| 			
+| 					
+| 					
+| 		
+| 		
+| 				
+| 							
+|- 
+|  '''Energy Mgmt'''	
+| 					
+| 					
+| 		
+| 		
+| 				
+| 							
+|- 
+| 			
+|  Low Power Mode			
+| 					
+|  No		
+| 		
+| 				
+| 							
+|- 
+| 			
+|  Contikis Energy Estimation		
+| 					
+| 		
+| 		
+| 				
+| 							
+|- 
+| 			
+| 					
+| 					
+| 		
+| 		
+| 				
+| 							
+|- 
+|  '''Flashing'''	
+| 					
+| 					
+| 		
+| 		
+| 				
+| 							
+|- 
+| 			
+|  Linux Manual				
+|  "master"				
+|  Yes		
+|  Yes		
+|  ???				
+| 							
+|- 
+| 			
+|  Linux Automatic			
+|  "daniel/inga-improvements"		
+|  Yes		
+|  Yes		
+|  ???				
+| 							
+|- 
+| 			
+|  OS X Manual				
+|  "master"				
+|  Yes		
+|  Yes		
+|  ???				
+| 							
+|- 
+| 			
+|  OS X Automatic			
+| 					
+|  WiP		
+|  		
+| 				
+|  Unclear if possible due to OS X libusb issues 	
+|- 
+| 			
+|  Windows Manual			
+| 					
+| 		
+| 		
+| 				
+| 							
+|- 
+| 			
+|  Windows Automatic			
+| 					
+| 		
+| 		
+| 				
+| 							
+|}
+
+
+
+
+{{TracNotice|{{PAGENAME}}}}
