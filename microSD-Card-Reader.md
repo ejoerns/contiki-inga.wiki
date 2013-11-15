@@ -1,4 +1,4 @@
-![SD Card Slot](http://enricojoerns.de/inga/sd_slot_with_card_cropped_small.png)
+![SD Card Slot](files/sd_slot_with_card.png)
 
 INGA provides a microSD card reader that can be used to store sensor data, share configuration data or setup encryption keys.
 
