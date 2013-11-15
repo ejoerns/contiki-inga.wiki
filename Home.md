@@ -36,7 +36,7 @@ Supported Storage devices:
 - **EEPROM** (COFFEE)
 - **internal Flash** (COFFEE, requires bootloader support!)
 - **onboard Flash module** (FAT/COFFEE)
-- **SD Card** (FAT/COFFEE)
+- **[[SD Card|microSD Card Reader]]** (FAT/COFFEE)
 
 ## Getting Started 
 
