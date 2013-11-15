@@ -17,15 +17,14 @@ Supported network stacks are
 
 ## Sensors
 
-INGA is provides these sensors:
+INGA provides these sensors:
 
 - 3 axis accelerometer (ADXL345)
 - 3 axis gyroscope (L3G4200D)
 - pressure/temperature sensor (BMP085)
 - a/d converter (AVR)
+- battery sensor
 - button
-
-Additionally an ADC and an ADC-based battery sensor are implemented.
 
 For using the Contiki sensor interface with these sensors read [[here...|Sensors]]
 
