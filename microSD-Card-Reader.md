@@ -21,15 +21,18 @@ The microSD card needs to be powered off to be able to read accelerometer measur
 
 Then you can use the diskio layer to check if a card is available and detect available partitions.
 
+    // detect available devices
     diskio_detect_devices();
 
+    // get pointer to device list
     struct diskio_device_info *info = diskio_devices();
+
+    // search for the first partition
     for (i = 0; i < DISKIO_MAX_DEVICES; i++) {
 
       // break if we have found an SD card partition
       if ((info + i)->type == (DISKIO_DEVICE_TYPE_SD_CARD | DISKIO_DEVICE_TYPE_PARTITION)) {
         info += i;
-        initialized = 1;
         break; 
       }
     }
