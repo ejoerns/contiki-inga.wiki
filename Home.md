@@ -27,7 +27,7 @@ Additionally an ADC and an ADC-based battery sensor are implemented.
 
 For using the Contiki sensor interface with these sensors read [[here...|Sensors]]
 
-## File Systems
+## Data Storage
 
 The Contiki INGA port currently provides support for two file systems:
 The Contiki [[Coffee|Coffee file system]] file system and the common [[FAT32|FAT file system]] file system.
