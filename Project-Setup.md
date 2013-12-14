@@ -17,6 +17,7 @@ _Prerequisites_: Directory with a clone of Contiki
         PROJECT_SOURCEFILES = file1.c file2.c
     
         CONTIKI = /path/to/contiki
+        include $(CONTIKI)/Makefile.include
 
     1. Replace `myproject` with the main file of your project
     2. Add other sourcefiles to `PROJECT_SOURCEFILES`
