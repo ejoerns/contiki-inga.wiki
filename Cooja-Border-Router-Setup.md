@@ -6,4 +6,4 @@
 
        sudo ./tunslip6 -v3 -a 127.0.0.1 aaaa::1/64
 
-6. Open the border router HTML interface with a webbrowser (IP should be `aaaa::200:0:0:1`).
+6. Open the border router HTML interface with a webbrowser (IP should be `[aaaa::200:0:0:1]`).
